@@ -8,13 +8,13 @@ const Register = () => {
 
     return (  
         <View>
-            <Text>Register Screen</Text>
+            <Text>This is register screen</Text>
 
-            <Button mode="contained" onPress={() => navigation.navigate("Home")}>
-                Home
+            <Button onPress={() => navigation.navigate("Login")}>
+                Ir para Login
             </Button>
         </View>
     );
 }
- 
+
 export default Register;
